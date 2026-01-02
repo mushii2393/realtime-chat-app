@@ -1,27 +1,83 @@
+.inputWrapper {
+  position: relative;
+  padding: 10px;
+}
+
+/* Form */
 .form {
   display: flex;
-  border-top: 2px solid #D3D3D3;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 50px;
+  padding: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
 }
 
+/* Textarea */
 .input {
+  flex: 1;
   border: none;
-  border-radius: 0;
-  padding: 5%;
-  width: 80%;
-  font-size: 1.2em;
-}
-
-input:focus, textarea:focus, select:focus{
+  resize: none;
+  border-radius: 50px;
+  padding: 12px 16px;
+  font-size: 1rem;
+  background: #f2f2f2;
   outline: none;
+  max-height: 120px;
 }
 
-.sendButton {
-  color: #fff !important;
-  text-transform: uppercase;
-  text-decoration: none;
-  background: #2979FF;
-  padding: 20px;
-  display: inline-block;
+/* Emoji Button */
+.emojiButton {
+  background: none;
   border: none;
-  width: 20%;
+  font-size: 1.4rem;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+/* Send Button */
+.sendButton {
+  background: linear-gradient(45deg, #2979FF, #6C63FF);
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  margin-left: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sendButton:hover:not(:disabled) {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.sendButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Emoji Picker */
+.emojiPicker {
+  position: absolute;
+  bottom: 65px;
+  left: 20px;
+  background: #1e1e2f;
+  padding: 10px;
+  border-radius: 12px;
+  display: flex;
+  gap: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+.emojiPicker span {
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.emojiPicker span:hover {
+  transform: scale(1.3);
 }

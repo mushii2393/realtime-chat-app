@@ -1,5 +1,100 @@
 .messages {
-  padding: 5% 0;
-  overflow: auto;
-  flex: auto;
+  padding: 10px;
+  overflow-y: auto;
 }
+
+/* Message container */
+.messageContainer {
+  display: flex;
+  align-items: flex-end;
+  margin: 10px 0;
+  animation: fadeIn 0.25s ease-in;
+}
+
+/* Alignment */
+.justifyStart {
+  justify-content: flex-start;
+}
+
+.justifyEnd {
+  justify-content: flex-end;
+}
+
+/* Message bubble */
+.messageBox {
+  border-radius: 18px;
+  padding: 10px 14px;
+  max-width: 70%;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.18);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.messageBox:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+/* Sender bubble */
+.backgroundBlue {
+  background: linear-gradient(135deg, #2979ff, #6c63ff);
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+/* Receiver bubble */
+.backgroundLight {
+  background: #f1f1f1;
+  color: #333;
+  border-bottom-left-radius: 4px;
+}
+
+/* Text */
+.messageText {
+  font-size: 1rem;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+/* Name & time */
+.sentText {
+  font-size: 0.75rem;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+/* Avatar */
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #6c63ff;
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 8px;
+}
+
+/* Padding helpers */
+.pl-10 {
+  padding-left: 10px;
+}
+
+.pr-10 {
+  padding-right: 10px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+

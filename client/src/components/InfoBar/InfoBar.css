@@ -1,28 +1,97 @@
 .infoBar {
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  background: #2979FF;
-  border-radius: 4px 4px 0 0;
-  height: 60px;
-  width: 100%;
+  align-items: center;
+  padding: 0 18px;
+  height: 70px;
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  color: white;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  border-radius: 12px 12px 0 0;
+  transition: all 0.3s ease;
 }
 
+.infoBar:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+}
+
+/* Left Section */
 .leftInnerContainer {
-  flex: 0.5;
   display: flex;
   align-items: center;
-  margin-left: 5%;
-  color: white;
+  gap: 10px;
 }
 
+.roomInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.roomInfo h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.roomInfo span {
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+
+/* Status Dot */
+.statusDot {
+  width: 10px;
+  height: 10px;
+  background: #2dff2d;
+  border-radius: 50%;
+  animation: pulse 1.5s infinite;
+}
+
+/* Online Icon */
+.onlineIcon {
+  width: 20px;
+}
+
+/* Right Section */
 .rightInnerContainer {
   display: flex;
-  flex: 0.5;
-  justify-content: flex-end;
-  margin-right: 5%;
+  align-items: center;
 }
 
-.onlineIcon {
-  margin-right: 5%;
+.iconButton {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.iconButton img {
+  width: 20px;
+  transition: all 0.3s ease;
+}
+
+.iconButton img:hover {
+  transform: rotate(15deg) scale(1.2);
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.9);
+    opacity: 0.6;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .roomInfo span {
+    display: none;
+  }
 }

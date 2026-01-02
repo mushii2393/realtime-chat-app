@@ -1,33 +1,120 @@
 .textContainer {
+  width: 22%;
+  background: #1f1f2e;
+  border-radius: 14px;
+  margin-left: 20px;
+  padding: 16px;
   display: flex;
   flex-direction: column;
-  margin-left: 100px;
   color: white;
-  height: 60%;
+  height: 100%;
+}
+
+/* Header */
+.sidebarHeader {
+  display: flex;
   justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
 }
 
-.activeContainer {
+.sidebarHeader h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.count {
+  background: #6c63ff;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+}
+
+/* Users list */
+.usersList {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+/* Scrollbar */
+.usersList::-webkit-scrollbar {
+  width: 6px;
+}
+
+.usersList::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 10px;
+}
+
+/* User item */
+.userItem {
   display: flex;
   align-items: center;
-  margin-bottom: 50%;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.activeItem {
+.userItem:hover {
+  background: #2c2c3d;
+  transform: translateX(4px);
+}
+
+/* Avatar */
+.avatar {
+  width: 36px;
+  height: 36px;
+  background: #6c63ff;
+  border-radius: 50%;
   display: flex;
   align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  position: relative;
 }
 
-.activeContainer img {
-  padding-left: 10px;
+/* Online dot */
+.statusDot {
+  width: 9px;
+  height: 9px;
+  background: #00e676;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  border: 2px solid #1f1f2e;
+  animation: pulse 1.4s infinite;
 }
 
-.textContainer h1 {
-  margin-bottom: 0px;
+/* Username */
+.username {
+  font-size: 0.95rem;
 }
 
-@media (min-width: 320px) and (max-width: 1200px) {
-  .textContainer {
-    display: none;
+/* No users */
+.noUsers {
+  color: #aaa;
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.8);
+    opacity: 0.6;
   }
 }
+
