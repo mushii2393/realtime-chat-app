@@ -16,18 +16,7 @@ This project is a **UI/UX enhanced version** of the original tutorial, with adde
 - Typing indicator (coming soon)
 - Online user animation and avatars
 
----
 
-## 🎨 Screenshots
-
-**Desktop Chat View**  
-![Chat Desktop](screenshots/chat-desktop.png)
-
-**Mobile Chat View**  
-![Chat Mobile](screenshots/chat-mobile.png)
-
-**Join Room Page**  
-![Join Room](screenshots/join-page.png)
 
 ---
 
