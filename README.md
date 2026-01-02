@@ -1,20 +1,49 @@
-# Realtime Chat Application
+# Realtime Chat Application 💬
 
-### [Live Site](https://realtime-chat-application.netlify.com)
+A modern, realtime chat application built with **React**, **Node.js**, **Express**, and **Socket.IO**.  
+This project is a **UI/UX enhanced version** of the original tutorial, with added features for a better user experience.
 
-### [🌟 Become a top 1% Next.js developer in only one course](https://jsmastery.pro/next15)
-### [🚀 Land your dream programming job in 6 months](https://jsmastery.pro/masterclass)
+---
 
-![Chat Application](https://i.ytimg.com/vi/ZwFA3YMfkoc/maxresdefault.jpg)
+## 🚀 Features
 
-## Introduction
-This is a code repository for the corresponding video tutorial. 
+- Join chat rooms with a **custom name** and **room name**
+- Send and receive messages **in real-time**
+- See **who is online** in the chat room
+- Smooth **UI/UX redesign** with gradients, shadows, and animations
+- Responsive layout for **desktop and mobile**
+- Emoji support in messages
+- Typing indicator (coming soon)
+- Online user animation and avatars
 
-In this video, we will create a full Realtime Chat Application. We're going to use  React on the front end, with NodeJS + Socket.io web socket library on the back end. 
+---
 
-By the end of this video, you will have a strong understanding of how to send and receive messages using web sockets and Socket.io to make any real-time application.
+## 🎨 Screenshots
 
-## Launch your development career with project-based coaching - https://www.jsmastery.pro
+**Desktop Chat View**  
+![Chat Desktop](screenshots/chat-desktop.png)
 
-Setup:
-- run ```npm i && npm start``` for both client and server side to start the development server
+**Mobile Chat View**  
+![Chat Mobile](screenshots/chat-mobile.png)
+
+**Join Room Page**  
+![Join Room](screenshots/join-page.png)
+
+---
+
+## 💻 Tech Stack
+
+- **Frontend:** React.js, React Router, CSS3
+- **Backend:** Node.js, Express.js, Socket.IO
+- **Websockets:** Real-time messaging with Socket.IO
+- **Deployment:** (Optional) Netlify / Heroku / Render
+
+---
+
+## ⚡ Getting Started
+
+### 1️⃣ Clone the repo
+```bash
+git clone https://github.com/mushii2393/realtime-chat-app.git
+cd realtime-chat-app
+
